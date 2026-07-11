@@ -18,7 +18,7 @@ A secure, interactive, and terminal-based banking application written in Python.
 ### Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone [https://github.com](https://github.com/MD-ANIKS/console-banking-system.git)
    ```
 2. Navigate to the project directory:
    ```bash
