@@ -29,17 +29,5 @@ A secure, interactive, and terminal-based banking application written in Python.
    python main.py
    ```
 
-## 📁 Database Structure
-The application automatically creates and updates a local file named `database.json` to keep persistence records between code execution runtimes:
-```json
-[
-    {
-        "name": "John",
-        "age": 24,
-        "email": "john@example.com",
-        "pin": "1234",
-        "accountNo.": "aB3!xC9",
-        "balance": 50000
-    }
-]
-```
+## 📁 Database
+The application automatically creates and updates a local file named `database.json` to keep persistence records between code execution runtimes
